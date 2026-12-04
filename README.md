@@ -1,3 +1,5 @@
+![Tanga Ibuki (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Tanga Ibuki (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
